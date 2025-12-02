@@ -1,0 +1,91 @@
+/* --- CONFIGURACIÓN GLOBAL Y FONDO OSCURO (Kali Look) --- */
+
+/* Cuerpo de la página: Color de fondo azul oscuro y fuente clara */
+body {
+    font-family: 'Consolas', 'Courier New', monospace; /* Fuente de terminal */
+    background-color: #1a1e23; /* Azul muy oscuro/casi negro */
+    color: #f0f0f0; /* Texto blanco brillante */
+    padding: 20px;
+    margin: 0;
+
+    /* Configuración de la imagen de fondo */
+    background-image: url('kali_logo.png'); /* Asegúrate de tener este archivo */
+    background-repeat: no-repeat;
+    background-position: center 200px; /* Centra la imagen y la baja un poco */
+    background-size: 300px auto; /* Ajusta el tamaño del logo */
+    background-attachment: fixed; /* Mantiene el logo fijo al hacer scroll */
+}
+
+/* Encabezados */
+h1, h2 {
+    color: #00ff00; /* Verde neón (similar al prompt de terminal) */
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5); /* Efecto de brillo de terminal */
+}
+
+/* Línea divisoria */
+hr {
+    border-color: #333;
+    margin: 30px 0;
+}
+
+/* --- ESTILO DEL FORMULARIO --- */
+#formulario-contenedor {
+    background-color: #2c313a; /* Un color ligeramente más claro que el fondo */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+#formulario-contenedor input, 
+#formulario-contenedor textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #00ff00; /* Borde verde neón */
+    background-color: #0d0f11; /* Fondo de entrada negro */
+    color: #f0f0f0; /* Texto blanco en la entrada */
+}
+
+#formulario-contenedor button {
+    background-color: #00ff00; /* Botón verde neón */
+    color: #1a1e23; /* Texto oscuro en el botón */
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#formulario-contenedor button:hover {
+    background-color: #00cc00; /* Verde más oscuro al pasar el mouse */
+}
+
+/* --- ESTILO DE LAS FICHAS GUARDADAS --- */
+.ficha {
+    background-color: #2c313a; 
+    border: 1px solid #444;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.ficha h3 {
+    margin-top: 0;
+    color: #00ff00; /* Título de herramienta en verde neón */
+}
+
+.ficha strong {
+    color: #90ee90; /* Verde claro para las etiquetas */
+}
+
+/* Estilo para el área de código/descripción */
+.ficha pre {
+    background-color: #131518; /* Fondo de código muy oscuro */
+    border: 1px solid #00ff00;
+    padding: 10px;
+    overflow-x: auto; /* Permite desplazamiento horizontal si el comando es largo */
+    color: #f0f0f0;
+}

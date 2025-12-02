@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kali Toolbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Fsocity Toolbox </h1>
+    
+    <div id="formulario-contenedor">
+        <h2>Agregar Nueva Herramienta</h2>
+        <input type="text" id="nombre-herramienta" placeholder="Ej: Nmap (Herramienta)">
+        <input type="text" id="categoria" placeholder="Ej: Escaneo de Puertos (Categoría)">
+        <textarea id="descripcion" placeholder="Comando de ejemplo y notas de uso legítimo..."></textarea>
+        <button onclick="agregarFicha()">Guardar Ficha</button>
+    </div>
+    
+    <hr>
+    
+    <h2>Fichas Guardadas</h2>
+    <div id="fichas-lista">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
